@@ -1,8 +1,0 @@
-ccxt
-argparse
-logging 
-six
-manim
-PyInstaller
-
-
